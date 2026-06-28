@@ -1,0 +1,17 @@
+.git
+.gitignore
+*.md
+.idea
+.vscode
+
+# Backend
+backend/.gradle
+backend/build
+backend/.idea
+backend/*.iml
+
+# Frontend
+frontend/node_modules
+frontend/.angular
+frontend/dist
+frontend/.git
