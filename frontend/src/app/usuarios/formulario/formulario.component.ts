@@ -25,6 +25,7 @@ export class FormularioComponent implements OnInit {
     nombre: ['', Validators.required],
     email: ['', [Validators.required, Validators.email]],
     password: ['', Validators.required],
+    telefono: [''],
   });
 
   ngOnInit(): void {
